@@ -1,3 +1,16 @@
+Software Requirements Specification For MyFM: Adaptive music player with personalized playlist generation
+(Version 1.0)
+
+Prepared By:
+
+Group ID: 202019
+
+Orkun Güneri-201611025
+
+Erenalp Kesici-201811406
+
+ Necati Anıl Gökkaya-201511025
+
 #  1.Introduction
 ## 1.1	Purpose
 The objective of this document is to explain an adaptive music player with personalized playlist generation called MyFm. 
