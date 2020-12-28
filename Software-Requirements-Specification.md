@@ -18,9 +18,9 @@ This music player aims to generate personalized playlists for the user after exa
 ## 1.2	Scope of the Project
 MyFm is a music player that allows for generating personalized playlists. The aim of this application is to satisfy the user with songs that they would enjoy listening to by finding the right recommendations.
 ## 1.3	Glossary
-UI	User Interface
-SRS	Software Requirements Specification
-OS	Operating System
+* UI  =>	User Interface
+* SRS =>	Software Requirements Specification
+* OS  =>	Operating System
 
 ## 1.4 References
 
