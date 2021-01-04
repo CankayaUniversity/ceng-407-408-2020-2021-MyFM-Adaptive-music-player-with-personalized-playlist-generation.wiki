@@ -1,16 +1,3 @@
- 
-# Literature Review 
-
-Prepared By:
-
-Group ID: 202019
-
-* Orkun Güneri-201611025
-
-* Erenalp Kesici-201811406
-
-* Necati Anıl Gökkaya-201511025
-
 ![](https://i.ibb.co/nss961f/Screenshot-2021-01-04-225636.png)
 
 # Abstract
