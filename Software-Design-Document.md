@@ -1,4 +1,3 @@
-Software Design Document
 # 1.INTRODUCTION
 ## 1.1 - Purpose
 The purpose of MyFM provides user’s to reach their personal music tastes and give them lookalike musics, groups or even different types of musics they might prefer. The Purpose of this document is guiding to users throughout the development phase of the MyFM and let’s users to look at producer’s poin. This document also fulfills the requirements of the Software Requirements Specifications.
