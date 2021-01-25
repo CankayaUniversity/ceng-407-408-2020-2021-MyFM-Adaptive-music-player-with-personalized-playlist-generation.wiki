@@ -2,11 +2,11 @@
 
 # Abstract
 In recent years the demand for personalization of recommendations have increased. This is because it’s far easier to find something that you’re looking for, recommended to you then have to search through the entire application. This is why we wanted to make this project about personalization of the recommendations to the user. We selected the music genre because it is a common occurrence that while listening to certain songs most people would enjoy to listen to similar songs that are in close proximity to the song that they are listening to right now.  In this paper, we are trying to explain the processes that are involved in this.
-Keywords: personalization of the recommendations, music genre, songs
+* Keywords: personalization of the recommendations, music genre, songs
 
 # Özet
 Son yıllarda tavsiyelerin kişiselleştirilmesine olan talep artmıştır. Bunun nedeni, aradığınız bir şeyin size dogru olarak tavsiye edilmesi,  kendinizin aramanizdan cok daha kolaydir ve her zaman akliniza bile gelmiyebilir. Bu yüzden bu projenin amacini, tavsiyelerin kullanıcıya göre kişiselleştirilmesi için yapmak istedik. Müzik türünü seçtik çünkü belirli şarkıları dinlerken çoğu insanın şu anda dinledikleri şarkıya çok yakın benzer şarkıları dinlemekten zevk alması yaygın bir durumdur. Bu yazıda, bununla ilgili süreçleri açıklamaya çalışıyoruz.
-Anahtar Kelimeler: tavsiyelerin kişiselleştirilmesi, müzik türü, şarkılar
+* Anahtar Kelimeler: tavsiyelerin kişiselleştirilmesi, müzik türü, şarkılar
 
 # 1.Introduction
 MyFm is an application that adapts to the songs that the user listens to and create playlists based upon that information. This application will be exclusively available on Android systems due to the fact that we are using Android Studio, as our choice of development platform. The purpose of this project is mostly to keep the user interested in using the application by making sure that the accurate recommendations are made. This goal is achieved by considering the meta fields, previous songs that user listened to and so on.
