@@ -1,6 +1,3 @@
-# Project Report for MyFM Adaptive music player 
-
-***
 
 # 1. Literature Review
 # Abstract
