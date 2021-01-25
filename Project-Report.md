@@ -1,3 +1,7 @@
+# Project Report for MyFM Adaptive music player 
+
+***
+
 # 1.Literature Review
 # Abstract
 In recent years the demand for personalization of recommendations have increased. This is because it’s far easier to find something that you’re looking for, recommended to you then have to search through the entire application. This is why we wanted to make this project about personalization of the recommendations to the user. We selected the music genre because it is a common occurrence that while listening to certain songs most people would enjoy to listen to similar songs that are in close proximity to the song that they are listening to right now.  In this paper, we are trying to explain the processes that are involved in this.
