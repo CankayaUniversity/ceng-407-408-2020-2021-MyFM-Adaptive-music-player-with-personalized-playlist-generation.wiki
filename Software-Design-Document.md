@@ -1,4 +1,4 @@
-# 1.INTRODUCTION
+# 1. INTRODUCTION
 ## 1.1 - Purpose
 The purpose of MyFM provides user’s to reach their personal music tastes and give them lookalike musics, groups or even different types of musics they might prefer. The Purpose of this document is guiding to users throughout the development phase of the MyFM and let’s users to look at producer’s poin. This document also fulfills the requirements of the Software Requirements Specifications.
 ## 1.2 - Glossary
@@ -10,7 +10,7 @@ The purpose of MyFM provides user’s to reach their personal music tastes and g
 Anybody that likes to listen to music. There is no age limit.
 ## 1.4 - Motivation
 As a 3-member senior student, our motivation was our learning appetite for application development, artificial intelligence and machine learning. In this project, we tried to find and satisfy those who like to listen to music as a band and those who want to discover new music.
-# 2.DESIGN OVERVIEW
+# 2. DESIGN OVERVIEW
 ## 2.1 - System Design Approach
 Although we did not meet outside the house, as much as we could and as our other lessons allowed, we connected via discord and talked about our project.
 ## 2.2 - Used Technologies
