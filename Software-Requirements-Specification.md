@@ -1,4 +1,4 @@
-#  1.Introduction
+# 1. Introduction
 ## 1.1	Purpose
 The main objective of this document is to explain the adaptive music player with personalized playlist generation called MyFm. This music player aims to generate personalized playlists for the user after examining a pattern in the user’s music taste. This application is for people that would like to be able to listen to songs that are in close proximity to what they have listened to before[1].
 ## 1.2	Scope of the Project
