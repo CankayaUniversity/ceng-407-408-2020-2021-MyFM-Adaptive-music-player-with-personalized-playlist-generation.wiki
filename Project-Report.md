@@ -35,9 +35,9 @@ The main objective of this document is to explain the adaptive music player with
 ### 2.1.2 Scope of the Project
 MyFm is a music player that allows for the generation of personalized playlists. The aim of this application is to satisfy the user with songs that they would enjoy listening to by finding the right recommendations.
 ### 2.1.3	Glossary
-* UI	User Interface
-* SRS	Software Requirements Specification
-* OS	Operating System
+* UI =>	User Interface
+* SRS =>	Software Requirements Specification
+* OS => 	Operating System
 
 ### 2.1.4 References
 
@@ -89,10 +89,10 @@ Listening to music at a high volume for a long time can cause long-term damage t
 ### 3.1.1 - Purpose
 The purpose of MyFM provides user’s to reach their personal music tastes and give them lookalike musics, groups or even different types of musics they might prefer. The Purpose of this document is guiding to users throughout the development phase of the MyFM and let’s users to look at producer’s poin.This document also fulfills the requirements of the Software Requirements Spesifications.
 ### 3.1.2 - Glossary
-* Term	Definition
-* User	Users of the application
-* Android Studio	Android Studio is a development platform that allows us to work on the Android operating system and develop applications.
-* Selected Music	Music that applications selected by using Users Data
+* Term => Definition
+* User => Users of the application
+* Android Studio => Android Studio is a development platform that allows us to work on the Android operating system and develop applications.
+* Selected Music => Music that applications selected by using Users Data
 ### 3.1.3 - Intended Audience
 Anybody that likes to listen to music.There is no age limit.
 ### 3.1.4 - Motivation
