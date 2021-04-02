@@ -37,14 +37,14 @@ There are no strict hardware requirements other than a smart phone with Android 
 ### 3.1.3. Software interfaces 
  This application will need a minimum of Android version 6.0(Marshmallow) or higher to be run.
 ### 3.1.4. Communications interfaces 
-Wireless or wired internet connection is required for listening to the songs.
+Wireless or wired internet connection is recommended for using the application.
 ## 3.2 Functional requirements
 Data will need to be collected to ensure accurate recommendations to the user.
 ## 3.3 Software System Attributes
 ### 3.3.1 Portability
 The system was designed and coded in Android Studio thus it will be available exclusively on Android devices.
 ### 3.3.2 Availability
-The system will be usable as long as there is an active internet connection.
+The system will be usable as long as the android phone is available.
 ### 3.3.3 Security 
 By using a number of secure network protocol techniques, it will be made as secure of an application as possible.
 ### 3.3.4 Adaptability 
