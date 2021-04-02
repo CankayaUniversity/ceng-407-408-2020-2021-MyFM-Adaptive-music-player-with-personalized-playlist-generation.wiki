@@ -66,7 +66,7 @@ The user interface requires to be run on Android platforms.
 #### 2.3.1.2 Hardware Interface 
 There are no strict hardware requirements other than that it is required for the user to have a smart phone with Android OS installed on it. 
 #### 2.3.1.3. Software interfaces 
- This application will need a minimum of Android version 4.1(Jelly Bean) or higher to be run.
+ This application will need a minimum of Android version 6.0(Marshmallow) or higher to be run.
 #### 2.3.1.4 Communications interfaces 
 Wireless or wired internet connection is required for listening to the songs and using the application.
 #### 2.3.2 Functional requirements
