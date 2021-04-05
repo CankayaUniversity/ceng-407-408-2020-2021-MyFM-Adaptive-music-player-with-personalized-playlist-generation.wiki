@@ -1,6 +1,6 @@
 # 1. Introduction
 ## 1.1	Purpose
-The main objective of this document is to explain the adaptive music player with personalized playlist generation called MyFm. This music player aims to generate personalized playlists for the user after examining a pattern in the user’s music taste. This application is for people that would like to be able to listen to songs that are in close proximity to what they have listened to before[1].
+The main objective of this document is to explain the adaptive music player with personalized playlist generation called MyFm. This music player aims to generate personalized playlists for the user after examining a pattern in the user’s music taste. This application is for people that would like to be able to listen to the songs that are in close proximity to the songs they have listened to and liked before [1].
 ## 1.2	Scope of the Project
 MyFm is a music player that allows for generating personalized playlists. The aim of this application is to satisfy the user with songs that they would enjoy listening to by finding the right recommendations.
 ## 1.3	Glossary
@@ -19,7 +19,7 @@ music player with personalized playlist generation.
 The third part introduces the requirements that come with using this application.
 # 2. Overall Description
 ## 2.1 Product Perspective
-MyFm is a self-contained, music player that will provide the user with personal playlists that will continually adapt to user’s listening history. It will look at many fields including metadata etc. in achieving its goal. 
+MyFm is a self-contained, music player that will provide the user with personalized playlists that will continually adapt to user’s music preference. It will receive feedbacks from the user and consider fields including metadata etc. in achieving its goal. 
 ### 2.1.1 Development Methodology
 For developing the project, we chose Android Studio as our development platform, because this platform fits our goals for this project and makes it easy to maintain its functions.
 ### 2.1.2 User Interface
@@ -37,14 +37,14 @@ There are no strict hardware requirements other than a smart phone with Android 
 ### 3.1.3. Software interfaces 
  This application will need a minimum of Android version 6.0(Marshmallow) or higher to be run.
 ### 3.1.4. Communications interfaces 
-Wireless or wired internet connection is recommended for using the application.
+Wireless or wired internet connection is recommended for using the application but can also be used offline by listening to previously downloaded songs.
 ## 3.2 Functional requirements
 Data will need to be collected to ensure accurate recommendations to the user.
 ## 3.3 Software System Attributes
 ### 3.3.1 Portability
 The system was designed and coded in Android Studio thus it will be available exclusively on Android devices.
 ### 3.3.2 Availability
-The system will be usable as long as the android phone is available.
+The system will be usable as long as the Android phone is available.
 ### 3.3.3 Security 
 By using a number of secure network protocol techniques, it will be made as secure of an application as possible.
 ### 3.3.4 Adaptability 
