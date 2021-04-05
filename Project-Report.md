@@ -31,7 +31,7 @@ In the entertainment world of today, it is very useful for the user to be able r
 # 2. Software Requirements Specification
 ## 2.1 Introduction
 ### 2.1.1 Purpose
-The main objective of this document is to explain the adaptive music player with personalized playlist generation called MyFm. This music player aims to generate personalized playlists for the user after examining a pattern in the user’s music taste. This application is for people that would like to be able to listen to songs that are in close proximity to what they have listened to before[1].
+The main objective of this document is to explain the adaptive music player with personalized playlist generation called MyFm. This music player aims to generate personalized playlists for the user after examining a pattern in the user’s music taste. This application is for people that would like to be able to listen to the songs that are in close proximity to the songs they have listened to and liked before [1].
 ### 2.1.2 Scope of the Project
 MyFm is a music player that allows for the generation of personalized playlists. The aim of this application is to satisfy the user with songs that they would enjoy listening to by finding the right recommendations.
 ### 2.1.3	Glossary
@@ -49,8 +49,8 @@ The second part of this SRS document explains the functionalities of the MyFM: A
 music player with personalized playlist generation.
 The third part introduces the requirements that come with using this application.
 ## 2.2 Overall Description
-### 2.2.1 Product Perspective
-MyFm is a self-contained, music player that will provide the user with personal playlists that will continually adapt to user’s listening history. It will look at many fields including metadata etc. in achieving its goal. 
+## 2.1 Product Perspective
+MyFm is a self-contained, music player that will provide the user with personalized playlists that will continually adapt to user’s music preference. It will receive feedbacks from the user and consider fields including metadata etc. in achieving its goal. 
 #### 2.2.1.1 Development Methodology
 For developing the project, we chose Android Studio as our development platform, because this platform fits our goals for this project and makes it easy to maintain its functions.
 #### 2.2.1.2 User Interface
@@ -68,7 +68,7 @@ There are no strict hardware requirements other than that it is required for the
 #### 2.3.1.3. Software interfaces 
  This application will need a minimum of Android version 6.0(Marshmallow) or higher to be run.
 #### 2.3.1.4 Communications interfaces 
-Wireless or wired internet connection is recommended for using the application.
+Wireless or wired internet connection is recommended for using the application but can also be used offline by listening to previously downloaded songs.
 #### 2.3.2 Functional requirements
 Some data will need to be collected to fulfill the goal of the application and ensure accurate recommendations delivered to the user.
 #### 2.3.3 Software System Attributes
