@@ -89,10 +89,12 @@ The system will not be tested on devices running operating systems other than An
 
 ## 6.3 	Update Account (UA)
 ### 6.3.1 Test Cases
-TC ID	Requirements	Priority	Scenario Description
-UA. 01		M	Enter a valid username id and password
-UA. 01		M	Enter a valid username and blank password
-UA. 01		M	Enter a blank username and valid password
-UA. 01		M	Enter a valid username and valid password
+| TC ID  | Requirements	| Priority | Scenario Description
+| ------------- | ------------- | ------------- | ------------- |
+| UA.01 |   | H | Enter an existing valid username id and password  |
+| UA.02  |   | H  | Enter an existing invalid username id and password  |
+| UA.03 |   | H | Enter an non-existing valid username id and password |
+| UA.04  |   | H  | Enter an non-existing invalid username id and password  |
+
 			
 
