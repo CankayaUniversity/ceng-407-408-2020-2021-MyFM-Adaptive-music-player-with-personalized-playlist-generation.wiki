@@ -1,8 +1,10 @@
  
 # 1.	INTRODUCTION
 ## 1.1 	Version Control
-Version No	Description of Changes	Date
-1.0	First Version	April 15, 2021
+		
+| Version No  | Description of Changes | Date |
+| ------------- | ------------- | ------------- |
+| 1.0 | First Version | April 15, 2021|
 		
 		
 
@@ -14,7 +16,10 @@ This test plan document aims to include the test cases that we are completing cu
 ## 1.4 	Terminology
 
 Acronym	Definition
-* UI	User Interface
+| Acronym | Definition |
+| ------------- | ------------- |
+| UI | User Interface|
+
 	
 	
 	
@@ -47,11 +52,12 @@ The system will not be tested on devices running operating systems other than An
 # 6.	TEST DESIGN SPECIFICATIONS
 ## 6.1 	Login (LG)
 ### 6.1.1 Test Cases
-TC ID	Requirements	Priority	Scenario Description
-LG.01		H	Enter a valid username and password
-LG.02		H	Enter a valid username and blank password
-LG.03		H	Enter a blank username and valid password
-LG.04		H	Enter a blank username and blank password
+| TC ID  | Requirements	| Priority | Scenario Description
+| ------------- | ------------- | ------------- | ------------- |
+| LG.01 |   | H | Enter a valid username and password  |
+| LG.02  |   | H  | Enter a valid username and blank password  |
+| LG.03 |   | H | Enter a blank username and valid password  |
+| LG.04  |   | H  | Enter a blank username and blank password  |
 			
 			
 
@@ -70,11 +76,12 @@ LG.04		H	Enter a blank username and blank password
 
 ## 6.2 	Register (RG)
 ### 6.2.1 Test Cases
-TC ID	Requirements	Priority	Scenario Description
-RG. 01		H	Enter an existing valid username id and password
-RG.02		H	Enter an existing invalid username id and password
-RG.03		H	Enter an non-existing valid username id and password
-RG.04		H	Enter an non-existing invalid username id and password
+| TC ID  | Requirements	| Priority | Scenario Description
+| ------------- | ------------- | ------------- | ------------- |
+| RG.01 |   | H | Enter an existing valid username id and password  |
+| RG.02  |   | H  | Enter an existing invalid username id and password  |
+| RG.03 |   | H | Enter an non-existing valid username id and password |
+| RG.04  |   | H  | Enter an non-existing invalid username id and password  |
 			
 			
 
