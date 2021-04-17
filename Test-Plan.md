@@ -42,9 +42,8 @@ The system will not be tested on devices running operating systems other than An
 * 	95% of the test cases passed
 * 	All High and Medium Priority test cases passed
 5.	References
-
-[1] 	[Online]. Available: https://github.com/CankayaUniversity/ceng-407-408-2020-2021-MyFM-Adaptive-music-player-with-personalized-playlist-generation/wiki/Software-Requirements-Specification.
-[2] 	"MyFmSDD," [Online]. Available: https://github.com/CankayaUniversity/ceng-407-408-2020-2021-MyFM-Adaptive-music-player-with-personalized-playlist-generation/wiki/Software-Design-Document.
+* [1] 	[Online]. Available: https://github.com/CankayaUniversity/ceng-407-408-2020-2021-MyFM-Adaptive-music-player-with-personalized-playlist-generation/wiki/Software-Requirements-Specification.
+* [2] 	"MyFmSDD," [Online]. Available: https://github.com/CankayaUniversity/ceng-407-408-2020-2021-MyFM-Adaptive-music-player-with-personalized-playlist-generation/wiki/Software-Design-Document.
 
 
 
