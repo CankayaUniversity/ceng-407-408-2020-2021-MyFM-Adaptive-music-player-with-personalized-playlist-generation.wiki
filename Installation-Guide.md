@@ -1,0 +1,1 @@
+# Installation of the application on Android
