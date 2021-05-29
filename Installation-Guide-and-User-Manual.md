@@ -6,7 +6,7 @@
 ## Login Page
 * User can enter a registered account's email and password information to login. 
 * If user cannot remember their password they can press Forgot My Password button and enter their email, then a mail where they will be able to enter a new password will be sent to that email.
-* User can press the floating Register button on bottom-right.
+* User can press the floating Register button on bottom-right to register.
 * ![](https://i.ibb.co/RT7dNzR/Screenshot-1622297046.jpg)
 ## Register Page
 * User can enter a non-existing and valid email and password to sign up.
