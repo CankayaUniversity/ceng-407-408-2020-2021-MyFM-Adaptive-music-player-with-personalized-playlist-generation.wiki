@@ -5,16 +5,28 @@
 # User Manual
 ## Login Page
 * User can enter a registered account's email and password information to login. 
-* If user cannot remember their password they can press Forgot My Password button to request a new password.
+* If user cannot remember their password they can press Forgot My Password button and enter their email, then a mail where they will be able to enter a new password will be sent to that email.
 * User can press the floating Register button on bottom-right.
 ## Register Page
 * User can enter a non-existing and valid email and password to sign up.
 * It is also optional to enter a username.
 * After registering user is sent to the home page.
 ## Home Page
-* User can view all the songs in this page and can search for a song by typing it on the top bar.
+* User can view all the songs in this page and search for a song or artist by typing it on the top bar.
 * The sidebar will show up after pressing the three-lines top left or swiping from the left side of the screen to the right.
 * Sidebar contains the following pages: Home, Liked Songs, Your Mix, History, Playlists, Account Settings, Sign Out
+## Songs
+* After pressing on a song it will open its page and start playing it.
+* In this page user can: 
+1. View the artists of that song and press on their names to view all of their songs.
+2. Like the song by pressing the thumbs up button on the left.
+3. Add this song to an existing playlist by pressing the plus(+) button in the middle.
+4. Press the loop button on the left to loop this song.
+5. Press the shuffle button so that the next song will be randomized.
+6. Move to a position on the by pressing on a position on the slider.
+7. Go back to the previous song.
+8. Pause/Play the song.
+9. Skip to the next song.
 ## Liked Songs
 * User can view their liked songs in this page.
 ## Your Mix
