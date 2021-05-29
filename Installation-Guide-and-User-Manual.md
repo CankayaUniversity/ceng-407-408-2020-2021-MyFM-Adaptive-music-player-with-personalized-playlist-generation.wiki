@@ -8,4 +8,8 @@
 * If user cannot remember their password they can press Forgot My Password button to request a new password.
 * User can press the floating Register button on bottom-right.
 ## Register Page
-User can enter a non-existing and valid email and password to sign up.
+* User can enter a non-existing and valid email and password to sign up.
+* It is also optional to enter a username.
+* After registering user is sent to the home page.
+## Home Page
+* User can view all the songs in this page and can search for a song by typing it on the top bar.
