@@ -20,7 +20,10 @@
 ## Your Mix
 * User can find their recommended list of songs in this page.
 ## History
-* Last listened songs are listed in this page.
+* Last listened songs of the user are listed in this page.
 ## Playlists
 * User can create playlists and add them songs and view them here by selecting the playlist from the dropdown menu.
 ## Account Settings
+* User can update their account information or delete their account in this page.
+## Sign Out
+* User can sign out of their account by pressing this button and confirming.
