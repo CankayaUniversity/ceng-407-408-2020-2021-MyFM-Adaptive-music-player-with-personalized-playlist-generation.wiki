@@ -1,2 +1,0 @@
-# Installation of the application on Android
-Download and install the apk from [here.](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-MyFM-Adaptive-music-player-with-personalized-playlist-generation/releases/download/1.0/myfm.apk)
