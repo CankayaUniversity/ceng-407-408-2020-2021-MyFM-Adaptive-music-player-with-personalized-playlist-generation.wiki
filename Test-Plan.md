@@ -92,13 +92,13 @@ The system will not be tested on devices running operating systems other than An
 ### 6.4.1 Test Cases
 | TC ID  | Requirements	| Priority | Scenario Description
 | ------------- | ------------- | ------------- | ------------- |
-| AP.01 |   | M | Click create and enter a nonempty name |
+| AP.01 |   | M | Click create and enter a non-empty name |
 | AP.02 |   | M | Click create and enter an empty name  |
 
 ## 6.5 Search Song (SS)
 ### 6.5.1 Test Cases
 | TC ID  | Requirements	| Priority | Scenario Description
 | ------------- | ------------- | ------------- | ------------- |
-| SS.01 |   | H | Search by entering a nonempty song/artist|
+| SS.01 |   | H | Search by entering a non-empty song/artist|
 | SS.02 |   | H | Search by entering an empty song/artist|
 
