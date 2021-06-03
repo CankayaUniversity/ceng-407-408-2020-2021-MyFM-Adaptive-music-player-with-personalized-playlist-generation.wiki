@@ -58,19 +58,6 @@ The system will not be tested on devices running operating systems other than An
 			
 			
 
-			
-
-
-
-
-
-
-
-
-
-
-
-
 ## 6.2 	Register (RG)
 ### 6.2.1 Test Cases
 | TC ID  | Requirements	| Priority | Scenario Description
@@ -78,10 +65,6 @@ The system will not be tested on devices running operating systems other than An
 | RG.01 |   | H | Enter an existing valid email and password  |
 | RG.02  |   | H  | Enter a non-existing/wrong/blank email and password|
 			
-			
-
-			
-
 ## 6.3 	Update Account (UA)
 ### 6.3.1 Test Cases
 | TC ID  | Requirements	| Priority | Scenario Description
@@ -102,3 +85,49 @@ The system will not be tested on devices running operating systems other than An
 | SS.01 |   | H | Search by entering a non-empty song/artist|
 | SS.02 |   | H | Search by entering an empty song/artist|
 
+# 7. Detailed Test Cases
+## 7.1 LG
+| TC ID  | LG|
+| ------------- | ------------- | 
+| Purpose | Enter a valid email and password | 
+| Requirements |-| 
+|Priority|High|
+|Estimated Time Needed|30 seconds|
+|Dependency|Registering cases need to be passed|
+|Procedure|[A01] Go to the login page <br /> [A02] Enter a valid email and password <br /> [A03] Press the login button <br />|
+## 7.2 RG
+| TC ID  | RG|
+| ------------- | ------------- | 
+| Purpose | Enter a valid email and password | 
+| Requirements |-| 
+|Priority|High|
+|Estimated Time Needed|1 minute|
+|Dependency|-|
+|Procedure|[A01] Go to the register page <br /> [A02] Enter a valid email and password <br /> [A03] Press the register button <br />|
+## 7.3 UA
+| TC ID  | UA|
+| ------------- | ------------- | 
+| Purpose | Enter a valid email and password | 
+| Requirements |-| 
+|Priority|High|
+|Estimated Time Needed|1 minute|
+|Dependency|-|
+|Procedure|[A01] Go to the update account page <br /> [A02] Enter a valid email and password <br /> [A03] Press the update button <br />|
+## 7.4 AP
+| TC ID  | AP|
+| ------------- | ------------- | 
+| Purpose | Add a playlist | 
+| Requirements |-| 
+|Priority|High|
+|Estimated Time Needed|30 seconds|
+|Dependency|-|
+|Procedure|[A01] Go to the playlist page <br /> [A02] Enter a non-empty name <br />|
+## 7.5 SS
+| TC ID  | SS|
+| ------------- | ------------- | 
+| Purpose | Search for a song | 
+| Requirements |-| 
+|Priority|High|
+|Estimated Time Needed|1 minute|
+|Dependency|-|
+|Procedure|[A01] Go to the home page <br /> [A02] Enter a non-empty song/artist name<br /> [A03] Press the register button <br />|
