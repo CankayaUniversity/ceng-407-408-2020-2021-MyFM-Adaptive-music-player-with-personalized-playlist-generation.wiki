@@ -54,9 +54,7 @@ The system will not be tested on devices running operating systems other than An
 | TC ID  | Requirements	| Priority | Scenario Description
 | ------------- | ------------- | ------------- | ------------- |
 | LG.01 |   | H | Enter a valid email and password  |
-| LG.02  |   | H  | Enter a valid email and blank password  |
-| LG.03 |   | H | Enter a blank email and valid password  |
-| LG.04  |   | H  | Enter a blank email and blank password  |
+| LG.02  |   | H  | Enter a valid email and wrong/blank password|
 			
 			
 
@@ -78,9 +76,7 @@ The system will not be tested on devices running operating systems other than An
 | TC ID  | Requirements	| Priority | Scenario Description
 | ------------- | ------------- | ------------- | ------------- |
 | RG.01 |   | H | Enter an existing valid email and password  |
-| RG.02  |   | H  | Enter an existing invalid email and password  |
-| RG.03 |   | H | Enter an non-existing valid email and password |
-| RG.04  |   | H  | Enter an non-existing invalid email and password  |
+| RG.02  |   | H  | Enter a non-existing/wrong/blank email and password|
 			
 			
 
@@ -90,10 +86,14 @@ The system will not be tested on devices running operating systems other than An
 ### 6.3.1 Test Cases
 | TC ID  | Requirements	| Priority | Scenario Description
 | ------------- | ------------- | ------------- | ------------- |
-| UA.01 |   | H | Enter an existing valid email and password  |
-| UA.02  |   | H  | Enter an existing invalid email and password  |
-| UA.03 |   | H | Enter an non-existing valid email  and password |
-| UA.04  |   | H  | Enter an non-existing invalid email and password  |
+| UA.01 |   | H | Enter a valid email and password |
+
+## 6.4 Add Playlist (AP)
+### 6.4.1 Test Cases
+| TC ID  | Requirements	| Priority | Scenario Description
+| ------------- | ------------- | ------------- | ------------- |
+| AP.01 |   | M | Click create and enter a nonempty name |
+| AP.02 |   | M | Click create and enter an empty name  |
 
 			
 
