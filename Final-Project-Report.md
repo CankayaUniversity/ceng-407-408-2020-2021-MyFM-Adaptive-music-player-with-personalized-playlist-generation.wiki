@@ -1,0 +1,1 @@
+Final Project Report can be accessed through [this link.](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-MyFM-Adaptive-music-player-with-personalized-playlist-generation/blob/main/408_Project_Report.pdf)
