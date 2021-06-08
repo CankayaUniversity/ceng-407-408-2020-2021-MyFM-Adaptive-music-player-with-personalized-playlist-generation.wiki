@@ -43,11 +43,7 @@ The system will not be tested on devices running operating systems other than An
 * 	All High and Medium Priority test cases passed
 # 5.	References
 * [1] 	[Online]. Available: https://github.com/CankayaUniversity/ceng-407-408-2020-2021-MyFM-Adaptive-music-player-with-personalized-playlist-generation/wiki/Software-Requirements-Specification.
-* [2] 	"MyFmSDD," [Online]. Available: https://github.com/CankayaUniversity/ceng-407-408-2020-2021-MyFM-Adaptive-music-player-with-personalized-playlist-generation/wiki/Software-Design-Document.
-
-
-
- 
+* [2] 	"MyFmSDD," [Online]. Available: https://github.com/CankayaUniversity/ceng-407-408-2020-2021-MyFM-Adaptive-music-player-with-personalized-playlist-generation/wiki/Software-Design-Document. 
 # 6.	TEST DESIGN SPECIFICATIONS
 ## 6.1 	Login (LG)
 ### 6.1.1 Test Cases
@@ -84,7 +80,7 @@ The system will not be tested on devices running operating systems other than An
 
 # 7. Detailed Test Cases
 ## 7.1 LG.01
-| TC ID  | LG|
+| TC ID  | LG.01|
 | ------------- | ------------- | 
 | Purpose | Enter a valid email and password | 
 | Requirements |-| 
@@ -92,17 +88,17 @@ The system will not be tested on devices running operating systems other than An
 |Estimated Time Needed|30 seconds|
 |Dependency|Registering cases need to be passed|
 |Procedure|[A01] Go to the login page <br /> [A02] Enter a valid email and password <br /> [A03] Press the login button <br />|
-## 7.2 LG.01
-| TC ID  | LG|
+## 7.2 LG.02
+| TC ID  | LG.02|
 | ------------- | ------------- | 
-| Purpose | Enter a valid email and password | 
+| Purpose | Enter a valid email and wrong/blank password | 
 | Requirements |-| 
 |Priority|High|
 |Estimated Time Needed|30 seconds|
 |Dependency|Registering cases need to be passed|
-|Procedure|[A01] Go to the login page <br /> [A02] Enter a valid email and password <br /> [A03] Press the login button <br />|
+|Procedure|[A01] Go to the login page <br /> [A02] Enter a valid email and wrong/blank password <br /> [A03] Press the login button <br />|
 ## 7.3 RG.01
-| TC ID  | RG|
+| TC ID  | RG.01|
 | ------------- | ------------- | 
 | Purpose | Enter a valid email and password | 
 | Requirements |-| 
@@ -111,16 +107,16 @@ The system will not be tested on devices running operating systems other than An
 |Dependency|-|
 |Procedure|[A01] Go to the register page <br /> [A02] Enter a valid email and password <br /> [A03] Press the register button <br />|
 ## 7.4 RG.02
-| TC ID  | RG|
+| TC ID  | RG.02|
 | ------------- | ------------- | 
-| Purpose | Enter a valid email and password | 
+| Purpose | Enter a non-existing/wrong/blank email and password | 
 | Requirements |-| 
 |Priority|High|
 |Estimated Time Needed|1 minute|
 |Dependency|-|
-|Procedure|[A01] Go to the register page <br /> [A02] Enter a valid email and password <br /> [A03] Press the register button <br />|
+|Procedure|[A01] Go to the register page <br /> [A02] Enter a non-existing/wrong/blank email and password <br /> [A03] Press the register button <br />|
 ## 7.5 UA.01
-| TC ID  | UA|
+| TC ID  | UA.01|
 | ------------- | ------------- | 
 | Purpose | Enter a valid email and password | 
 | Requirements |-| 
@@ -129,7 +125,7 @@ The system will not be tested on devices running operating systems other than An
 |Dependency|-|
 |Procedure|[A01] Go to the update account page <br /> [A02] Enter a valid email and password <br /> [A03] Press the update button <br />|
 ## 7.6 AP.01
-| TC ID  | AP|
+| TC ID  | AP.01|
 | ------------- | ------------- | 
 | Purpose | Add a playlist | 
 | Requirements |-| 
@@ -138,16 +134,16 @@ The system will not be tested on devices running operating systems other than An
 |Dependency|-|
 |Procedure|[A01] Go to the playlist page <br /> [A02] Enter a non-empty name <br />|
 ## 7.7 AP.02
-| TC ID  | AP|
+| TC ID  | AP.02|
 | ------------- | ------------- | 
 | Purpose | Add a playlist | 
 | Requirements |-| 
 |Priority|High|
 |Estimated Time Needed|30 seconds|
 |Dependency|-|
-|Procedure|[A01] Go to the playlist page <br /> [A02] Enter a non-empty name <br />|
+|Procedure|[A01] Go to the playlist page <br /> [A02] Enter an empty name <br />|
 ## 7.5 SS.01
-| TC ID  | SS|
+| TC ID  | SS.01|
 | ------------- | ------------- | 
 | Purpose | Search for a song | 
 | Requirements |-| 
@@ -156,11 +152,11 @@ The system will not be tested on devices running operating systems other than An
 |Dependency|-|
 |Procedure|[A01] Go to the home page <br /> [A02] Enter a non-empty song/artist name<br /> [A03] Press the register button <br />|
 ## 7.6 SS.02
-| TC ID  | SS|
+| TC ID  | SS.02|
 | ------------- | ------------- | 
 | Purpose | Search for a song | 
 | Requirements |-| 
 |Priority|High|
 |Estimated Time Needed|1 minute|
 |Dependency|-|
-|Procedure|[A01] Go to the home page <br /> [A02] Enter a non-empty song/artist name<br /> [A03] Press the register button <br />|
+|Procedure|[A01] Go to the home page <br /> [A02] Enter a empty song/artist name<br /> [A03] Press the register button <br />|
