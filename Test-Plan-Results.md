@@ -1,4 +1,4 @@
-## 1.Individual Test Results
+## 1. Individual Test Results
 | TC ID  | Priority | Date Run | Run By| Result | Explanation |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | LG.01 |H | 28/05/2021 |Erenalp Kesici|Pass| User logged in|
