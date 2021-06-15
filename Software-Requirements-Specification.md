@@ -37,7 +37,7 @@ There are no strict hardware requirements other than a smart phone with Android 
 ### 3.1.3. Software interfaces 
  This application will need a minimum of Android version 6.0(Marshmallow) or higher to be run.
 ### 3.1.4. Communications interfaces 
-Wireless or wired internet connection is recommended for using the application but can also be used offline by listening to previously downloaded songs.
+Wireless or wired internet connection is recommended for using the application.
 ## 3.2 Functional requirements
 Data will need to be collected to ensure accurate recommendations to the user.
 ## 3.3 Software System Attributes
