@@ -68,7 +68,7 @@ There are no strict hardware requirements other than that it is required for the
 #### 2.3.1.3. Software interfaces 
  This application will need a minimum of Android version 6.0(Marshmallow) or higher to be run.
 #### 2.3.1.4 Communications interfaces 
-Wireless or wired internet connection is recommended for using the application but can also be used offline by listening to previously downloaded songs.
+Wireless or wired internet connection is recommended for using the application.
 #### 2.3.2 Functional requirements
 Some data will need to be collected to fulfill the goal of the application and ensure accurate recommendations delivered to the user.
 #### 2.3.3 Software System Attributes
@@ -105,7 +105,7 @@ MyFM made and developed with Android Studio IDE.Our target users are mostly Andr
 ### 3.2.3 - Architecture Design of Simulation
 Users will be able to choose from around 30 different music genres. As a result of the elections, they will choose from the music groups that come across. As a result of the selections, they will reveal your general musical taste and recommend songs accordingly.
 #### 3.2.3.1 Options Menu
-Users can reach their Library, Liked, Your Mix, History and Downloads.They will be able to  Stop, Play , Skip songs .
+Users can reach their Library, Liked, Your Mix and History.They will be able to  Stop, Play , Skip songs.
 
 ## 3.3 EXTERNAL INTERFACE REQUIREMENTS
 ### 3.3.1 - Hardware Interfaces
