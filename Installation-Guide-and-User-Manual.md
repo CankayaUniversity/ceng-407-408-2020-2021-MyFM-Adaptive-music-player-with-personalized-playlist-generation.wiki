@@ -17,7 +17,7 @@
 * User can view all the songs in this page and search for a song or artist by typing it on the top bar.
 * The sidebar will show up after pressing the three-lines top left or swiping from the left side of the screen to the right.
 * Sidebar contains the following pages: Home, Liked Songs, Your Mix, History, Playlists, Account Settings, Sign Out
-* ![](https://i.ibb.co/FWN3nvz/Screenshot-1622296953.jpg) ![](https://i.ibb.co/Bq2xk94/Screenshot-1622297428.jpg) ![](https://i.ibb.co/r6J7x7d/Screenshot-1622297436.jpg)
+* ![](https://i.ibb.co/FWN3nvz/Screenshot-1622296953.jpg) ![](https://i.ibb.co/Bq2xk94/Screenshot-1622297428.jpg) ![](https://i.ibb.co/gy8Psf2/Screenshot-1623780035.jpg)
 ## Songs
 * After pressing on a song it will open its page and start playing it.
 * In this page user can: 
@@ -30,7 +30,7 @@
 7. Go back to the previous song.
 8. Pause/Play the song.
 9. Skip to the next song.
-* ![](https://i.ibb.co/C7YB35n/Screenshot-1622297793.jpg)
+* ![](https://i.ibb.co/x2GZ7k3/Screenshot-1623780054.jpg)
 ## Liked Songs
 * User can view their liked songs in this page.
 ## Your Mix
@@ -39,7 +39,9 @@
 * Last listened songs of the user are listed in this page.
 ## Playlists
 * User can create playlists and add them songs and view them here by selecting the playlist from the dropdown menu.
+* ![](https://i.ibb.co/y5gqV6X/Screenshot-1623780197.jpg)
 ## Account Settings
 * User can update their account information or delete their account in this page.
+* ![](https://i.ibb.co/JHSRqsS/Screenshot-1623780175.jpg)
 ## Sign Out
 * User can sign out of their account by pressing this button and confirming.
