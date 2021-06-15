@@ -18,7 +18,7 @@ MyFM made and developed with Android Studio IDE. Our target users are mostly And
 ## 2.3 - Architecture Design of Simulation
 Users will be able to choose from around 30 different music genres. As a result of the elections, they will choose from the music groups that come across. As a result of the selections, they will reveal your general musical taste and recommend songs accordingly.
 ### 2.3.1 Options Menu
-Users can reach their Library, Liked, Your Mix, History and Downloads.They will be able to  Stop, Play , Skip songs .
+Users can reach their Library, Liked, Your Mix and History.They will be able to  Stop, Play , Skip songs.
 
 # 3.EXTERNAL INTERFACE REQUIREMENTS
 ## 3.1 - Hardware Interfaces
