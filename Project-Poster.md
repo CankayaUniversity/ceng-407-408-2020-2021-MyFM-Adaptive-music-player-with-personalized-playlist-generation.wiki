@@ -1,1 +1,1 @@
-Project Poster can be accessed through this link.
+Project Poster can be accessed through [this link.](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-MyFM-Adaptive-music-player-with-personalized-playlist-generation/blob/main/MyFm_Ceng408_Poster.pdf)
